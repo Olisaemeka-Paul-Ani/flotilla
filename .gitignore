@@ -1,0 +1,19 @@
+# binaries and test output
+*.exe
+*.test
+*.out
+/bin/
+
+# go workspace file
+go.work
+
+# editor folders
+.vscode/
+.idea/
+
+# local notes
+RESUME_NOTES.md
+WRITEUP_NOTES.md
+
+# project instructions (private)
+CLAUDE.md
