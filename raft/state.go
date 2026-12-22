@@ -1,6 +1,8 @@
 // Package raft is customary. Every file declares the package it belongs to.
 package raft
 
+import "fmt"
+
 type leader struct {
 	nextIndex  []int
 	matchIndex []int
@@ -26,4 +28,14 @@ type server struct {
 	leaderProp  leader
 	commitIndex int
 	lastApplied int
+}
+
+func newServer(arg int) (*server, error) {
+	if arg <= 0 {
+		return nil, fmt.Errorf("invalid input %d", arg)
+	}
+	p := new(server)
+	p.id = arg
+	p.status = "follower"
+	return p, nil
 }
