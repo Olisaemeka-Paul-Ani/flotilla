@@ -1,4 +1,6 @@
-![Flotilla: five ships sailing in formation](docs/flotilla-banner.png)
+<p align="center">
+  <img src="docs/flotilla-banner.png" alt="Flotilla: five ships sailing in formation" width="600">
+</p>
 
 # flotilla
 
