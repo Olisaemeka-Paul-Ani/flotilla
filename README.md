@@ -1,3 +1,5 @@
+![Flotilla: five ships sailing in formation](docs/flotilla-banner.png)
+
 # flotilla
 
 A replicated key-value store in Go, built on the Raft consensus algorithm and tested with a deterministic fault-injection simulator.
